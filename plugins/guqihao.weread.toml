@@ -1,0 +1,6 @@
+repository = "https://github.com/guqihao-7/openidea-weread"
+
+[[versions]]
+version = "0.4.1"
+package = "https://github.com/guqihao-7/openidea-weread/releases/download/v0.4.1/guqihao.weread-0.4.1.oiplugin"
+sha256 = "6121ac8219684935ed1d22882b4199cac44db31a6f950e124e562847a9c3f45e"
